@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Polygon?>
+
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Polygon fill="DODGERBLUE" layoutX="300.0" layoutY="93.0" points="-50.0, 40.0, -50.0, 107.0, 50.0, 107.0, 50.0, 40.0, 63.0, 40.0, -3.0, -13.0, -63.0, 40.0" stroke="BLACK" strokeType="INSIDE" />
+      <Label id="label1" layoutX="125.0" layoutY="80.0" stylesheets="@style.css" text="Label" />
+      <Label layoutX="408.0" layoutY="65.0" styleClass="input" stylesheets="@style.css" text="Label" />
+   </children>
+</Pane>
